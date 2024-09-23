@@ -66,20 +66,22 @@ Unity setup is done, now just add the code:
 4. that should be it!
 
 ## Options
-a. `skinNameToken`:
+
+- `skinNameToken`:
     - look below for something like this:  
         ```csharp
         self.SetStringByToken("COOLGUY_SKIN_MYCOOLPALADINSKIN_NAME", "Cool Paladin Skin");
         ```  
     - the name token is the one in all caps.
-c. `passiveEffectType`, `hitEffectType`, `swingEffectType`, `spinSlashEffectType`, `empoweredSpinSlashEffectType`, `CSSEffect`: 
+- `passiveEffectType`, `hitEffectType`, `swingEffectType`, `spinSlashEffectType`, `empoweredSpinSlashEffectType`, `CSSEffect`: 
     - see all the options [here](https://github.com/ArcPh1r3/PaladinMod/blob/master/PaladinMod/Modules/Effects.cs) or let visual studio autocomplete for you
-d. `hitEffect`, `swingEffect`, `spinSlashEffect`, `empoweredSpinSlashEffect`:  
+    - if you want to/want me to add more options just reach out
+- `hitEffect`, `swingEffect`, `spinSlashEffect`, `empoweredSpinSlashEffect`:  
     - advanced. don't worry about these
     - If you know what you're doing, you can pass in completely custom effects here. they'll have to be loaded in awake tho. reach out if you want to/want me to add async support
-d. `eyeTrailColor`, `swordBeamProjectileColor`:  
+- `eyeTrailColor`, `swordBeamProjectileColor`:  
     - these are Unity colors. you can try `Color.blue`, `Color.white`, or any color with 0-1 RGB values like this `new Color(0.5f, 0.5f, 0.5f)`
-b. `the rest`:
+- `the rest`:
     - mouse over them for tooltips. if there are no tooltips let `thetimesweeper` know
 
 any questions reach out to `thetimesweeper` on discord, love ya
